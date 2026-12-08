@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Guía fácil Kids II · Bruno</title>
+  <style>
+    :root {
+      --ink: #1f2933;
+      --muted: #52606d;
+      --line: #d9e2ec;
+      --paper: #fffdf8;
+      --accent: #1d4e89;
+      --soft: #e8f1fb;
+      --ok: #0f6b4c;
+      --step: #fff7ed;
+      --step-border: #fdba74;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #eef2f6;
+      color: var(--ink);
+      font-family: "Avenir Next", "Segoe UI", sans-serif;
+      line-height: 1.5;
+    }
+    .wrap {
+      max-width: 820px;
+      margin: 20px auto 48px;
+      background: var(--paper);
+      padding: 36px 40px 48px;
+      border: 1px solid #d3dce6;
+    }
+    h1 { font-size: 26px; margin: 0 0 6px; color: var(--accent); letter-spacing: -0.02em; }
+    h2 {
+      font-size: 19px;
+      margin: 28px 0 10px;
+      color: var(--accent);
+      border-bottom: 2px solid var(--soft);
+      padding-bottom: 5px;
+    }
+    p, li { font-size: 16px; }
+    .meta { color: var(--muted); font-size: 14px; margin: 0 0 16px; }
+    .banner {
+      background: var(--soft);
+      border-left: 5px solid var(--accent);
+      padding: 12px 14px;
+      margin: 12px 0 20px;
+      font-size: 15px;
+    }
+    .how {
+      background: var(--step);
+      border: 1px solid var(--step-border);
+      border-radius: 10px;
+      padding: 12px 14px;
+      margin: 8px 0 14px;
+    }
+    .how .title {
+      font-weight: 700;
+      color: #9a3412;
+      margin: 0 0 6px;
+      font-size: 15px;
+    }
+    .how ol { margin: 0; padding-left: 22px; }
+    .how li { margin: 3px 0; font-size: 15px; }
+    .words {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 8px 0 14px;
+    }
+    .word {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-size: 14px;
+    }
+    .word em { color: var(--muted); font-style: normal; font-size: 12px; margin-left: 4px; }
+    .example {
+      background: #f0fdf4;
+      border: 1px solid #86efac;
+      border-radius: 10px;
+      padding: 10px 14px;
+      margin: 8px 0 14px;
+      font-size: 15px;
+    }
+    .try {
+      border: 1px dashed #94a3b8;
+      border-radius: 10px;
+      padding: 12px 14px;
+      margin: 8px 0 16px;
+      background: #fff;
+    }
+    .try .label {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+    .blank {
+      display: inline-block;
+      min-width: 70px;
+      border-bottom: 2px solid #7b8794;
+      height: 1em;
+    }
+    .line {
+      border-bottom: 1px solid #c5d0dc;
+      height: 34px;
+      margin-bottom: 4px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 8px 0 14px;
+      font-size: 15px;
+    }
+    th, td {
+      border: 1px solid var(--line);
+      padding: 8px 10px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th { background: var(--soft); font-size: 13px; }
+    .ok { color: var(--ok); }
+    .parent {
+      background: #f7fafc;
+      border-top: 3px solid var(--accent);
+      margin-top: 36px;
+      padding-top: 8px;
+    }
+    .small { font-size: 14px; color: var(--muted); }
+    .unit-num {
+      display: inline-block;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--accent);
+      color: #fff;
+      text-align: center;
+      line-height: 28px;
+      font-size: 14px;
+      font-weight: 700;
+      margin-right: 6px;
+    }
+    @media print {
+      body { background: #fff; }
+      .wrap { margin: 0; border: 0; padding: 10mm 12mm; max-width: none; }
+      .no-print { display: none; }
+      h2, .how, .example, .try { break-inside: avoid; }
+      .parent { break-before: page; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <p class="meta no-print">Para imprimir · Kids II · examen escrito</p>
+    <h1>Guía fácil para Bruno</h1>
+    <p class="meta">Kids II · escrito 09/12 · 17 a 19 h · Nombre: ________________</p>
+
+    <div class="banner">
+      Hola Bruno. Mañana solo es el <strong>escrito</strong>.
+      En cada tema vas a ver: <strong>1)</strong> palabras · <strong>2)</strong> cómo hacerlo · <strong>3)</strong> un ejemplo · <strong>4)</strong> un poquito para practicar.
+      <br /><br />
+      <strong>Hoy con papá (40 min):</strong> leé 1 tema → mirá “Cómo hacerlo” → hacé el “Probalo vos” → pasá al siguiente.
+    </div>
+
+    <!-- 1 -->
+    <h2><span class="unit-num">1</span> Mi día (rutinas)</h2>
+    <div class="words">
+      <span class="word">get up <em>me levanto</em></span>
+      <span class="word">have breakfast <em>desayuno</em></span>
+      <span class="word">go to school <em>voy a la escuela</em></span>
+      <span class="word">have lunch <em>almuerzo</em></span>
+      <span class="word">play <em>juego</em></span>
+      <span class="word">have dinner <em>ceno</em></span>
+      <span class="word">go to bed <em>me acuesto</em></span>
+      <span class="word">in the morning <em>de mañana</em></span>
+      <span class="word">in the evening <em>de tarde/noche</em></span>
+      <span class="word">at night <em>de noche</em></span>
+    </div>
+
+    <div class="how">
+      <p class="title">Cómo hacerlo</p>
+      <ol>
+        <li>Si es algo que hacés siempre → Present Simple.</li>
+        <li>Afirmativo: <em>I get up at 7.</em></li>
+        <li>Negativo: poné <strong>don’t</strong> → <em>I don’t watch TV.</em></li>
+        <li>Pregunta: <strong>Do you…?</strong> → Yes, I do. / No, I don’t.</li>
+      </ol>
+    </div>
+
+    <div class="example">
+      <strong>Ejemplo:</strong> I get up at 7. I have breakfast in the morning.
+      I go to school. I don’t go to bed late.
+    </div>
+
+    <div class="try">
+      <div class="label">Probalo vos</div>
+      <p>a) I _______________ (get up) at 8.</p>
+      <p>b) I _______________ (not / watch) TV in the morning.</p>
+      <p>c) _______________ you have breakfast at 8? → Yes, I _______________.</p>
+      <p>d) Escribí 2 oraciones de tu día:</p>
+      <div class="line"></div>
+      <div class="line"></div>
+    </div>
+
+    <!-- 2 -->
+    <h2><span class="unit-num">2</span> Ropa (qué está usando ahora)</h2>
+    <div class="words">
+      <span class="word">T-shirt <em>remera</em></span>
+      <span class="word">shirt <em>camisa</em></span>
+      <span class="word">trousers / pants <em>pantalón</em></span>
+      <span class="word">skirt <em>pollera</em></span>
+      <span class="word">dress <em>vestido</em></span>
+      <span class="word">jacket <em>campera</em></span>
+      <span class="word">shoes <em>zapatos</em></span>
+      <span class="word">socks <em>medias</em></span>
+      <span class="word">hat <em>gorro</em></span>
+      <span class="word">bag <em>mochila</em></span>
+    </div>
+
+    <div class="how">
+      <p class="title">Cómo hacerlo</p>
+      <ol>
+        <li>Es “ahora” / en una foto → usá <strong>am / is / are + -ing</strong>.</li>
+        <li>I <strong>am</strong> wearing… · He/She <strong>is</strong> wearing… · They <strong>are</strong> wearing…</li>
+        <li>Negativo: isn’t / aren’t wearing…</li>
+        <li>Pregunta: Is he wearing…? → Yes, he is. / No, he isn’t.</li>
+      </ol>
+    </div>
+
+    <div class="example">
+      <strong>Ejemplo:</strong> She is wearing a blue dress. She is wearing white shoes.
+      She isn’t wearing a hat.
+    </div>
+
+    <div class="try">
+      <div class="label">Probalo vos</div>
+      <p>a) He _______________ (wear) a red T-shirt.</p>
+      <p>b) They _______________ (not / wear) boots.</p>
+      <p>c) _______________ she wearing a jacket? → No, she _______________.</p>
+      <p>d) Escribí 2 oraciones de tu ropa de hoy:</p>
+      <div class="line"></div>
+      <div class="line"></div>
+    </div>
+
+    <!-- 3 -->
+    <h2><span class="unit-num">3</span> Actividades y días</h2>
+    <div class="words">
+      <span class="word">do karate <em>hago karate</em></span>
+      <span class="word">play football <em>juego al fútbol</em></span>
+      <span class="word">swim <em>nado</em></span>
+      <span class="word">dance <em>bailo</em></span>
+      <span class="word">read <em>leo</em></span>
+      <span class="word">ride a bike <em>ando en bici</em></span>
+      <span class="word">Monday <em>lunes</em></span>
+      <span class="word">Saturday <em>sábado</em></span>
+      <span class="word">Sunday <em>domingo</em></span>
+      <span class="word">weekend <em>finde</em></span>
+    </div>
+
+    <div class="how">
+      <p class="title">Cómo hacerlo (he / she)</p>
+      <ol>
+        <li>Afirmativo: el verbo lleva <strong>-s</strong> → <em>He plays football.</em></li>
+        <li>Pregunta: <strong>Does he…?</strong> / <strong>Does she…?</strong> (el verbo SIN -s).</li>
+        <li>Respuestas cortas: <strong>Yes, he does.</strong> / <strong>No, he doesn’t.</strong></li>
+        <li>Truco: nunca digas “Yes, he do” ni “Does he plays”.</li>
+      </ol>
+    </div>
+
+    <div class="example">
+      <strong>Ejemplo:</strong> Does he do karate on Saturday? → Yes, he does.<br />
+      On Sunday I ride my bike. I don’t go to school at the weekend.
+    </div>
+
+    <div class="try">
+      <div class="label">Probalo vos</div>
+      <p>a) Does she play tennis? (sí) → <span class="blank" style="min-width:130px"></span></p>
+      <p>b) Does he swim on Monday? (no) → <span class="blank" style="min-width:130px"></span></p>
+      <p>c) _______________ he _______________ (play) football on Sunday?</p>
+      <p>d) Escribí 2 oraciones de tu finde:</p>
+      <div class="line"></div>
+      <div class="line"></div>
+    </div>
+
+    <!-- 4 -->
+    <h2><span class="unit-num">4</span> Trabajos y cómo van al trabajo</h2>
+    <div class="words">
+      <span class="word">teacher <em>maestro/a</em></span>
+      <span class="word">doctor <em>médico</em></span>
+      <span class="word">cook <em>cocinero</em></span>
+      <span class="word">police officer <em>policía</em></span>
+      <span class="word">football player <em>futbolista</em></span>
+      <span class="word">vet <em>veterinario</em></span>
+      <span class="word">by bus <em>en bondi</em></span>
+      <span class="word">by car <em>en auto</em></span>
+      <span class="word">by bike <em>en bici</em></span>
+      <span class="word">on foot <em>a pie</em></span>
+    </div>
+
+    <div class="how">
+      <p class="title">Cómo hacerlo</p>
+      <ol>
+        <li>Tu futuro: <strong>I want to be a…</strong> (doctor / teacher / …).</li>
+        <li>Trabajo de alguien: <em>He is a teacher.</em></li>
+        <li>Cómo va: <em>He goes to work by bus.</em> / <em>She goes to work by car.</em></li>
+        <li>Ojo: he/she → <strong>goes</strong> (con -s).</li>
+      </ol>
+    </div>
+
+    <div class="example">
+      <strong>Ejemplo:</strong> My dad is a teacher. He goes to work by car.
+      I want to be a football player.
+    </div>
+
+    <div class="try">
+      <div class="label">Probalo vos</div>
+      <p>a) I want to be a _______________.</p>
+      <p>b) My mum / dad is a _______________. He/She goes to work _______________.</p>
+      <p>c) Escribí 2 oraciones:</p>
+      <div class="line"></div>
+      <div class="line"></div>
+    </div>
+
+    <!-- 5 -->
+    <h2><span class="unit-num">5</span> Animales de la granja (ahora)</h2>
+    <div class="words">
+      <span class="word">cow <em>vaca</em></span>
+      <span class="word">horse <em>caballo</em></span>
+      <span class="word">sheep <em>oveja</em></span>
+      <span class="word">pig <em>cerdo</em></span>
+      <span class="word">chicken <em>pollo</em></span>
+      <span class="word">duck <em>pato</em></span>
+      <span class="word">farmer <em>granjero</em></span>
+      <span class="word">eating <em>comiendo</em></span>
+      <span class="word">running <em>corriendo</em></span>
+      <span class="word">sleeping <em>durmiendo</em></span>
+    </div>
+
+    <div class="how">
+      <p class="title">Cómo hacerlo</p>
+      <ol>
+        <li>Mirás una foto → Present Continuous: <strong>is / are + -ing</strong>.</li>
+        <li>Uno: <em>The cow is eating.</em></li>
+        <li>Varios: <em>The pigs are playing.</em></li>
+        <li>Pregunta: Is the dog sleeping? → Yes, it is. / No, it isn’t.</li>
+      </ol>
+    </div>
+
+    <div class="example">
+      <strong>Ejemplo:</strong> The horse is running. The cows are eating grass.
+      The farmer is feeding the chickens.
+    </div>
+
+    <div class="try">
+      <div class="label">Probalo vos</div>
+      <p>a) The pig _______________ (eat).</p>
+      <p>b) The ducks _______________ (not / fly).</p>
+      <p>c) _______________ the cat sleeping? → Yes, it _______________.</p>
+      <p>d) Escribí 2 oraciones:</p>
+      <div class="line"></div>
+      <div class="line"></div>
+    </div>
+
+    <!-- 6 -->
+    <h2><span class="unit-num">6</span> Cosas que tengo (camping)</h2>
+    <div class="words">
+      <span class="word">tent <em>carpa</em></span>
+      <span class="word">sleeping bag <em>bolsa de dormir</em></span>
+      <span class="word">torch <em>linterna</em></span>
+      <span class="word">map <em>mapa</em></span>
+      <span class="word">rucksack <em>mochila</em></span>
+      <span class="word">clean / dirty <em>limpio / sucio</em></span>
+      <span class="word">new / old <em>nuevo / viejo</em></span>
+      <span class="word">big / small <em>grande / chico</em></span>
+    </div>
+
+    <div class="how">
+      <p class="title">Cómo hacerlo</p>
+      <ol>
+        <li>I / you / we / they → <strong>have got</strong> / haven’t got.</li>
+        <li>He / she → <strong>has got</strong> / hasn’t got.</li>
+        <li>Pregunta: Have you got a tent? → Yes, I have. / No, I haven’t.</li>
+        <li>Has she got a map? → Yes, she has. / No, she hasn’t.</li>
+      </ol>
+    </div>
+
+    <div class="example">
+      <strong>Ejemplo:</strong> I’ve got a new tent. I haven’t got a compass.
+      My sleeping bag is clean and big.
+    </div>
+
+    <div class="try">
+      <div class="label">Probalo vos</div>
+      <p>a) I _______________ got a torch.</p>
+      <p>b) She _______________ got a map.</p>
+      <p>c) Have you got a tent? (no) → <span class="blank" style="min-width:130px"></span></p>
+      <p>d) Has he got a sleeping bag? (sí) → <span class="blank" style="min-width:130px"></span></p>
+      <p>e) Escribí 2 oraciones:</p>
+      <div class="line"></div>
+      <div class="line"></div>
+    </div>
+
+    <!-- Cheat -->
+    <h2>Si te trabás, mirá acá</h2>
+    <table>
+      <tr><th>La consigna habla de…</th><th>Usá esto</th></tr>
+      <tr><td>tu día / siempre</td><td>I get up… / I don’t… / Do you…?</td></tr>
+      <tr><td>ropa ahora / una foto</td><td>is/are wearing…</td></tr>
+      <tr><td>he/she + actividad</td><td>Does he…? Yes, he does.</td></tr>
+      <tr><td>qué quiero ser</td><td>I want to be a…</td></tr>
+      <tr><td>animales en una foto</td><td>is/are + -ing</td></tr>
+      <tr><td>cosas que tengo</td><td>have got / has got</td></tr>
+    </table>
+
+    <div class="banner">
+      <strong>Antes de entregar:</strong>
+      1) leé la consigna otra vez ·
+      2) fijate si es sí, no o pregunta ·
+      3) he/she = does / is / has ·
+      4) escribí oraciones cortas.
+    </div>
+
+    <div class="parent">
+      <h2>Clave para papá</h2>
+      <p class="small">Que Bruno intente solo. Después miran juntos.</p>
+      <p class="ok"><strong>1</strong> a) get up · b) don’t watch · c) Do / do</p>
+      <p class="ok"><strong>2</strong> a) is wearing · b) aren’t wearing · c) Is / isn’t</p>
+      <p class="ok"><strong>3</strong> a) Yes, she does. · b) No, he doesn’t. · c) Does / play</p>
+      <p class="ok"><strong>4</strong> libre (I want to be a… / goes to work by…)</p>
+      <p class="ok"><strong>5</strong> a) is eating · b) aren’t flying · c) Is / is</p>
+      <p class="ok"><strong>6</strong> a) have/’ve · b) has/’s · c) No, I haven’t. · d) Yes, he has.</p>
+    </div>
+  </div>
+</body>
+</html>

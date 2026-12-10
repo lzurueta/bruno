@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Guía de Inglés · 3.er grado · 4.to bimestre</title>
+  <style>
+    :root {
+      --ink: #1f2933;
+      --muted: #52606d;
+      --line: #d9e2ec;
+      --paper: #fffdf8;
+      --accent: #1d4e89;
+      --soft: #e8f1fb;
+      --ok: #0f6b4c;
+      --warn: #9a3412;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #eef2f6;
+      color: var(--ink);
+      font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Times New Roman", serif;
+      line-height: 1.45;
+    }
+    .wrap {
+      max-width: 900px;
+      margin: 24px auto 64px;
+      background: var(--paper);
+      padding: 40px 48px 56px;
+      border: 1px solid #d3dce6;
+    }
+    h1, h2, h3 { font-family: "Avenir Next", "Segoe UI", sans-serif; letter-spacing: -0.02em; }
+    h1 { font-size: 28px; margin: 0 0 8px; color: var(--accent); }
+    h2 { font-size: 20px; margin: 36px 0 12px; color: var(--accent); border-bottom: 2px solid var(--soft); padding-bottom: 6px; }
+    h3 { font-size: 16px; margin: 22px 0 8px; }
+    p, li { font-size: 16px; }
+    .meta { color: var(--muted); font-size: 14px; margin: 0 0 20px; font-family: "Avenir Next", "Segoe UI", sans-serif; }
+    .banner {
+      background: var(--soft);
+      border-left: 4px solid var(--accent);
+      padding: 12px 16px;
+      margin: 16px 0 24px;
+      font-family: "Avenir Next", "Segoe UI", sans-serif;
+      font-size: 14px;
+    }
+    .box {
+      border: 1px solid var(--line);
+      padding: 14px 16px;
+      margin: 12px 0 18px;
+      background: #fff;
+    }
+    .rule { display: flex; gap: 12px; margin: 10px 0; align-items: flex-start; }
+    .badge {
+      flex: 0 0 28px; height: 28px; border-radius: 50%;
+      background: var(--accent); color: #fff; display: grid; place-items: center;
+      font-family: "Avenir Next", "Segoe UI", sans-serif; font-size: 13px; font-weight: 700;
+    }
+    .lines { margin: 8px 0 16px; }
+    .line {
+      border-bottom: 1px solid #c5d0dc;
+      height: 32px;
+    }
+    .line.tall { height: 40px; }
+    table { width: 100%; border-collapse: collapse; margin: 12px 0 18px; font-size: 15px; }
+    th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+    th { background: var(--soft); font-family: "Avenir Next", "Segoe UI", sans-serif; font-size: 13px; }
+    .blank { display: inline-block; min-width: 90px; border-bottom: 1px solid #7b8794; height: 1.1em; }
+    .num { font-family: "Avenir Next", "Segoe UI", sans-serif; font-weight: 700; color: var(--accent); }
+    .parent { background: #f7fafc; border-top: 3px solid var(--accent); margin-top: 48px; padding-top: 8px; }
+    .ok { color: var(--ok); }
+    .small { font-size: 14px; color: var(--muted); }
+    .en { font-style: italic; }
+    .say {
+      font-family: "Avenir Next", "Segoe UI", sans-serif;
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    .flash {
+      border: 1px dashed #9fb3c8;
+      padding: 14px 12px;
+      text-align: center;
+      background: #fff;
+      min-height: 88px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 6px;
+    }
+    .flash .pic { font-size: 28px; line-height: 1; }
+    .flash .hint { font-size: 13px; color: var(--muted); font-family: "Avenir Next", "Segoe UI", sans-serif; }
+    .oral {
+      border: 1px solid var(--line);
+      padding: 12px 14px;
+      margin: 10px 0;
+      background: #fff;
+    }
+    @media print {
+      body { background: #fff; }
+      .wrap { margin: 0; border: 0; padding: 12mm 14mm; max-width: none; }
+      .no-print { display: none; }
+      h2 { break-after: avoid; }
+      .box, table, .grid-2, .oral { break-inside: avoid; }
+      .parent { break-before: page; }
+    }
+    @media (max-width: 640px) {
+      .wrap { padding: 24px 18px 40px; margin: 0; border: 0; }
+      .grid-2 { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <p class="meta no-print">Imprimí esta guía · 3.er grado · Inglés 4.to bimestre · Complejo Educativo José Hernández</p>
+    <h1>Guía de Inglés</h1>
+    <p class="meta">3.er grado · 4.to bimestre · para estudiar en casa · Nombre: ________________</p>
+
+    <div class="banner">
+      El colegio evalúa <strong>partes del cuerpo y la cara</strong>, adjetivos del pelo
+      (<em>long, short, straight, curly, wavy</em>) y describir con <strong>have got</strong>
+      (afirmativo, negativo, preguntas y respuestas cortas).
+      Hay evaluación <strong>escrita</strong> (6 consignas) y <strong>oral</strong> (3 preguntas con dibujos).
+      Libro: <em>Hey Friends! 1</em>, Unit 4 (págs. 52–63 y 114–116) + cuaderno.
+      <br /><br />
+      <strong>Plan de estudio (3 días):</strong> día 1 vocabulario del cuerpo y el pelo (20 min) ·
+      día 2 <em>have got</em> afirmativo y negativo (20 min) ·
+      día 3 preguntas, respuestas cortas, oral y mini evaluación (25 min).
+      En cada bloque: él lee en voz alta, escribe él y después te describe a alguien de la casa.
+    </div>
+
+    <h2>1. Partes del cuerpo y la cara</h2>
+    <p>Aprendé estas palabras. Decilas en voz alta y tocá esa parte en vos.</p>
+    <table>
+      <tr><th>English</th><th>Español</th><th>Cómo suena (aprox.)</th></tr>
+      <tr><td>hair</td><td>pelo / cabello</td><td>jer</td></tr>
+      <tr><td>eyes</td><td>ojos</td><td>áis</td></tr>
+      <tr><td>mouth</td><td>boca</td><td>máuz</td></tr>
+      <tr><td>nose</td><td>nariz</td><td>nóus</td></tr>
+      <tr><td>ear</td><td>oreja</td><td>íar</td></tr>
+      <tr><td>hand</td><td>mano</td><td>jánd</td></tr>
+      <tr><td>finger</td><td>dedo (de la mano)</td><td>fínguer</td></tr>
+      <tr><td>arm</td><td>brazo</td><td>árm</td></tr>
+      <tr><td>leg</td><td>pierna</td><td>leg</td></tr>
+      <tr><td>foot / feet</td><td>pie / pies</td><td>fut / fits</td></tr>
+    </table>
+    <div class="box">
+      <strong>Ojo con el plural:</strong> un pie = <em>foot</em> · dos pies = <em>feet</em> (cambia la palabra).<br />
+      Un ojo = <em>eye</em> · dos ojos = <em>eyes</em>. Una oreja = <em>ear</em> · dos orejas = <em>ears</em>.
+    </div>
+
+    <h3>Ejercicio 1. Uní con flecha (escribí la pareja)</h3>
+    <p>a) nose → <span class="blank"></span></p>
+    <p>b) mouth → <span class="blank"></span></p>
+    <p>c) arm → <span class="blank"></span></p>
+    <p>d) feet → <span class="blank"></span></p>
+    <p>e) finger → <span class="blank"></span></p>
+
+    <h3>Ejercicio 2. Completá en inglés</h3>
+    <p>a) I see with my <span class="blank"></span>.</p>
+    <p>b) I smell with my <span class="blank"></span>.</p>
+    <p>c) I walk with my <span class="blank"></span>.</p>
+    <p>d) I write with my <span class="blank"></span>.</p>
+    <p>e) I hear with my <span class="blank"></span>.</p>
+
+    <h3>Ejercicio 3. Ortografía</h3>
+    <p>Corregí las palabras mal escritas:</p>
+    <p>a) <em>nos</em> → <span class="blank"></span></p>
+    <p>b) <em>mout</em> → <span class="blank"></span></p>
+    <p>c) <em>fingers</em> (¿está bien o mal?) → <span class="blank"></span></p>
+    <p>d) <em>foots</em> → <span class="blank"></span></p>
+    <p>e) <em>hairs</em> (para “pelo” de una persona) → mejor: <span class="blank"></span></p>
+
+    <h2>2. Cómo es el pelo (adjetivos)</h2>
+    <table>
+      <tr><th>English</th><th>Español</th><th>Ejemplo</th></tr>
+      <tr><td>long</td><td>largo</td><td>long hair</td></tr>
+      <tr><td>short</td><td>corto</td><td>short hair</td></tr>
+      <tr><td>straight</td><td>lacio / recto</td><td>straight hair</td></tr>
+      <tr><td>curly</td><td>rizado / con rulos</td><td>curly hair</td></tr>
+      <tr><td>wavy</td><td>ondulado</td><td>wavy hair</td></tr>
+    </table>
+    <div class="box">
+      Orden típico: <strong>largo/corto + forma</strong>.<br />
+      <em>long and straight hair</em> · <em>short and curly hair</em> · <em>long and wavy hair</em>
+    </div>
+
+    <h3>Ejercicio 4. Traducí al inglés</h3>
+    <p>a) pelo largo → <span class="blank" style="min-width:160px"></span></p>
+    <p>b) pelo corto → <span class="blank" style="min-width:160px"></span></p>
+    <p>c) pelo lacio → <span class="blank" style="min-width:160px"></span></p>
+    <p>d) pelo con rulos → <span class="blank" style="min-width:160px"></span></p>
+    <p>e) pelo ondulado → <span class="blank" style="min-width:160px"></span></p>
+
+    <h3>Ejercicio 5. Completá con long / short / straight / curly / wavy</h3>
+    <p>a) My hair is not curly. It is _______________.</p>
+    <p>b) Her hair is not short. It is _______________.</p>
+    <p>c) His hair has ringlets. It is _______________.</p>
+    <p>d) Soft waves = _______________ hair.</p>
+
+    <h2>3. Have got = “tener” (describir)</h2>
+    <p>En este tema, <em>have got</em> se usa para decir qué tiene alguien (pelo, ojos, etc.).</p>
+
+    <h3>Afirmativo (sí tiene)</h3>
+    <table>
+      <tr><th>Persona</th><th>Forma</th><th>Ejemplo</th></tr>
+      <tr><td>I</td><td>I’ve got…</td><td>I’ve got short hair.</td></tr>
+      <tr><td>You</td><td>You’ve got…</td><td>You’ve got green eyes.</td></tr>
+      <tr><td>He / She</td><td>He’s got… / She’s got…</td><td>She’s got long and straight hair.</td></tr>
+      <tr><td>We / They</td><td>We’ve got… / They’ve got…</td><td>They’ve got brown eyes.</td></tr>
+    </table>
+    <p class="small"><em>I’ve got</em> = I have got · <em>She’s got</em> = She has got · <em>He’s got</em> = He has got</p>
+
+    <h3>Negativo (no tiene)</h3>
+    <table>
+      <tr><th>Persona</th><th>Forma</th><th>Ejemplo</th></tr>
+      <tr><td>I</td><td>I haven’t got…</td><td>I haven’t got long hair.</td></tr>
+      <tr><td>He / She</td><td>He hasn’t got… / She hasn’t got…</td><td>He hasn’t got curly hair.</td></tr>
+      <tr><td>We / They</td><td>We haven’t got… / They haven’t got…</td><td>They haven’t got blue eyes.</td></tr>
+    </table>
+
+    <div class="box">
+      <strong>Truco:</strong> <em>he / she / it</em> → usa <strong>has</strong> / <strong>hasn’t</strong>.<br />
+      El resto (<em>I, you, we, they</em>) → <strong>have</strong> / <strong>haven’t</strong>.
+    </div>
+
+    <h3>Ejercicio 6. Completá con ’ve got o ’s got</h3>
+    <p>a) I _______________ brown eyes.</p>
+    <p>b) She _______________ long hair.</p>
+    <p>c) He _______________ short and curly hair.</p>
+    <p>d) They _______________ big hands.</p>
+
+    <h3>Ejercicio 7. Pasá a negativo</h3>
+    <p>a) She’s got long hair. → <span class="blank" style="min-width:260px"></span></p>
+    <p>b) I’ve got curly hair. → <span class="blank" style="min-width:260px"></span></p>
+    <p>c) He’s got green eyes. → <span class="blank" style="min-width:260px"></span></p>
+
+    <h3>Ejercicio 8. Armá la oración</h3>
+    <p>Ordená las palabras:</p>
+    <p>a) got / She’s / and / long / hair / straight</p>
+    <div class="lines"><div class="line"></div></div>
+    <p>b) short / I’ve / curly / got / and / hair</p>
+    <div class="lines"><div class="line"></div></div>
+    <p>c) hasn’t / He / long / got / hair</p>
+    <div class="lines"><div class="line"></div></div>
+
+    <h2>4. Preguntas y respuestas cortas</h2>
+    <table>
+      <tr><th>Pregunta</th><th>Sí</th><th>No</th></tr>
+      <tr>
+        <td>Have I got…?<br />Have you got…?<br />Have we / they got…?</td>
+        <td>Yes, I / you / we / they <strong>have</strong>.</td>
+        <td>No, I / you / we / they <strong>haven’t</strong>.</td>
+      </tr>
+      <tr>
+        <td>Has he got…?<br />Has she got…?</td>
+        <td>Yes, he / she <strong>has</strong>.</td>
+        <td>No, he / she <strong>hasn’t</strong>.</td>
+      </tr>
+    </table>
+
+    <div class="box">
+      <strong>Modelos del protocolo:</strong><br />
+      Has she got green eyes? → Yes, she has. / No, she hasn’t.<br />
+      Has he got curly hair? → Yes, he has. / No, he hasn’t.<br />
+      Have you got long hair? → Yes, I have. / No, I haven’t.
+    </div>
+
+    <h3>Ejercicio 9. Completá la pregunta</h3>
+    <p>a) _______________ she got blue eyes?</p>
+    <p>b) _______________ he got wavy hair?</p>
+    <p>c) _______________ you got short hair?</p>
+    <p>d) _______________ they got brown eyes?</p>
+
+    <h3>Ejercicio 10. Respondé corto</h3>
+    <p>a) Has she got green eyes? (sí) → <span class="blank" style="min-width:140px"></span></p>
+    <p>b) Has he got curly hair? (no) → <span class="blank" style="min-width:140px"></span></p>
+    <p>c) Have you got long hair? (sí) → <span class="blank" style="min-width:140px"></span></p>
+    <p>d) Has she got straight hair? (no) → <span class="blank" style="min-width:140px"></span></p>
+
+    <h3>Ejercicio 11. Miralo y describílo</h3>
+    <p>Usá estas ideas (podés inventar):</p>
+    <p class="en">Tom: short and curly hair · brown eyes</p>
+    <p class="en">Ana: long and straight hair · green eyes</p>
+    <p>a) Describe Tom:</p>
+    <div class="lines"><div class="line"></div><div class="line"></div></div>
+    <p>b) Describe Ana:</p>
+    <div class="lines"><div class="line"></div><div class="line"></div></div>
+    <p>c) Has Tom got long hair?</p>
+    <div class="lines"><div class="line"></div></div>
+    <p>d) Has Ana got curly hair?</p>
+    <div class="lines"><div class="line"></div></div>
+
+    <h2>5. Práctica oral (como en el pizarrón)</h2>
+    <p>En el oral te van a mostrar dibujos y te hacen 3 preguntas. Practicá en voz alta con papá.</p>
+
+    <div class="grid-2">
+      <div class="flash">
+        <div class="pic">👀</div>
+        <strong>eyes</strong>
+        <div class="hint">What are these?</div>
+      </div>
+      <div class="flash">
+        <div class="pic">👃</div>
+        <strong>nose</strong>
+        <div class="hint">What’s this?</div>
+      </div>
+      <div class="flash">
+        <div class="pic">💇‍♀️</div>
+        <strong>long / curly hair</strong>
+        <div class="hint">Has she got short hair?</div>
+      </div>
+      <div class="flash">
+        <div class="pic">👦</div>
+        <strong>short / straight hair</strong>
+        <div class="hint">Describe the boy.</div>
+      </div>
+    </div>
+
+    <div class="oral">
+      <strong>Ronda 1 — Vocabulario</strong>
+      <p>Papá señala una parte del cuerpo. Bruno dice la palabra en inglés.</p>
+      <p class="say">Posibles: hair, eyes, mouth, nose, ear, hand, finger, arm, leg, foot/feet</p>
+    </div>
+    <div class="oral">
+      <strong>Ronda 2 — Describe</strong>
+      <p>Mirando una foto o a alguien de la casa, Bruno dice dos oraciones:</p>
+      <p class="en">She’s got… / He’s got… / I’ve got…</p>
+    </div>
+    <div class="oral">
+      <strong>Ronda 3 — Pregunta y respuesta corta</strong>
+      <p>Papá pregunta: <em>Has she got curly hair?</em> / <em>Have you got green eyes?</em></p>
+      <p>Bruno responde solo: <em>Yes, she has.</em> / <em>No, I haven’t.</em> (etc.)</p>
+    </div>
+
+    <h3>Ejercicio 12. Escribí sobre vos</h3>
+    <p>Completá con la verdad:</p>
+    <p>a) I’ve got _______________ hair.</p>
+    <p>b) I’ve got _______________ eyes.</p>
+    <p>c) I haven’t got _______________.</p>
+    <p>d) Has your mum / dad got curly hair? → <span class="blank" style="min-width:160px"></span></p>
+
+    <h2>6. Mini evaluación (como en el colegio)</h2>
+    <p>Hacé esto sin ayuda. Después papá corrige con la clave.</p>
+
+    <p class="num">A. Vocabulario</p>
+    <p>Escribí en inglés: ojos · nariz · brazo · pies · pelo</p>
+    <div class="lines"><div class="line"></div><div class="line"></div></div>
+
+    <p class="num">B. Adjetivos</p>
+    <p>Uní: long · short · straight · curly · wavy &nbsp;→&nbsp; largo · corto · lacio · rizado · ondulado</p>
+    <p>(escribí las cinco parejas)</p>
+    <div class="lines"><div class="line"></div><div class="line"></div></div>
+
+    <p class="num">C. Afirmativo</p>
+    <p>Completá: She _______ got long and straight hair. &nbsp; I _______ got short hair.</p>
+    <div class="lines"><div class="line"></div></div>
+
+    <p class="num">D. Negativo</p>
+    <p>Pasá a negativo: He’s got curly hair.</p>
+    <div class="lines"><div class="line"></div></div>
+
+    <p class="num">E. Pregunta y respuesta</p>
+    <p>1) Armá la pregunta: she / green eyes / got / Has</p>
+    <div class="lines"><div class="line"></div></div>
+    <p>2) Respondé (no): _______________________________</p>
+
+    <p class="num">F. Describe</p>
+    <p>Escribí dos oraciones sobre un amigo o familiar (pelo + ojos).</p>
+    <div class="lines"><div class="line tall"></div><div class="line tall"></div></div>
+
+    <div class="parent">
+      <h2>Clave para papá (no mostrar hasta corregir)</h2>
+      <p class="small">
+        Cómo acompañar: 15–20 minutos por bloque. Él lee en voz alta (pronunciación cuenta).
+        En el escrito: ortografía de las palabras de la lista y <em>have/has / haven’t/hasn’t</em>.
+        En el oral: respuestas cortas claras, sin traducir al español.
+        Libro de apoyo: <em>Hey Friends! 1</em> Unit 4.
+      </p>
+      <p class="small">
+        Palabras que tiene que saber escribir: hair, eyes, mouth, nose, ear, hand, finger, arm, leg, foot, feet,
+        long, short, straight, curly, wavy, got, hasn’t, haven’t.
+      </p>
+
+      <p><strong>Ej. 1:</strong> a) nariz · b) boca · c) brazo · d) pies · e) dedo</p>
+      <p><strong>Ej. 2:</strong> a) eyes · b) nose · c) feet · d) hand / fingers · e) ear / ears</p>
+      <p><strong>Ej. 3:</strong> a) nose · b) mouth · c) bien (plural de finger) · d) feet · e) hair (en este nivel se usa <em>hair</em>, no <em>hairs</em>)</p>
+      <p><strong>Ej. 4:</strong> a) long hair · b) short hair · c) straight hair · d) curly hair · e) wavy hair</p>
+      <p><strong>Ej. 5:</strong> a) straight (o wavy, si lo justifica) · b) long · c) curly · d) wavy</p>
+      <p><strong>Ej. 6:</strong> a) ’ve got · b) ’s got · c) ’s got · d) ’ve got</p>
+      <p><strong>Ej. 7:</strong> a) She hasn’t got long hair. · b) I haven’t got curly hair. · c) He hasn’t got green eyes.</p>
+      <p><strong>Ej. 8:</strong> a) She’s got long and straight hair. · b) I’ve got short and curly hair. · c) He hasn’t got long hair.</p>
+      <p><strong>Ej. 9:</strong> a) Has · b) Has · c) Have · d) Have</p>
+      <p><strong>Ej. 10:</strong> a) Yes, she has. · b) No, he hasn’t. · c) Yes, I have. · d) No, she hasn’t.</p>
+      <p><strong>Ej. 11 (modelo):</strong> a) He’s got short and curly hair. He’s got brown eyes. · b) She’s got long and straight hair. She’s got green eyes. · c) No, he hasn’t. · d) No, she hasn’t.</p>
+      <p><strong>Ej. 12:</strong> libre, si usa el vocabulario y have got bien.</p>
+
+      <p><strong>Mini evaluación A:</strong> eyes · nose · arm · feet · hair</p>
+      <p><strong>B:</strong> long–largo · short–corto · straight–lacio · curly–rizado · wavy–ondulado</p>
+      <p><strong>C:</strong> ’s / has · ’ve / have</p>
+      <p><strong>D:</strong> He hasn’t got curly hair.</p>
+      <p><strong>E:</strong> 1) Has she got green eyes? · 2) No, she hasn’t.</p>
+      <p><strong>F:</strong> dos oraciones con <em>’s got / ’ve got</em> + pelo y/o ojos. Valorar más estructura correcta que creatividad.</p>
+
+      <p class="small">
+        El día antes: solo vocabulario en voz alta + 3 preguntas orales con dibujos o fotos.
+        No hace falta estudiar más de 15 minutos si ya practicó los tres bloques.
+      </p>
+    </div>
+  </div>
+</body>
+</html>

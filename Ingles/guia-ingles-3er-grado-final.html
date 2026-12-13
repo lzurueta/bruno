@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Guía Final de Inglés · 3.er grado · Bruno</title>
+  <style>
+    :root {
+      --ink: #1f2933;
+      --muted: #52606d;
+      --line: #d9e2ec;
+      --paper: #fffdf8;
+      --accent: #1d4e89;
+      --soft: #e8f1fb;
+      --ok: #0f6b4c;
+      --orange: #9a3412;
+      --orange-bg: #fff7ed;
+      --green-bg: #f0fdf4;
+      --green-border: #86efac;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #eef2f6;
+      color: var(--ink);
+      font-family: "Avenir Next", "Segoe UI", sans-serif;
+      line-height: 1.55;
+    }
+    .wrap {
+      max-width: 800px;
+      margin: 16px auto 40px;
+      background: var(--paper);
+      padding: 32px 36px 44px;
+      border: 1px solid #d3dce6;
+    }
+    h1 { font-size: 24px; margin: 0 0 4px; color: var(--accent); }
+    h2 {
+      font-size: 18px;
+      margin: 26px 0 10px;
+      color: var(--accent);
+      border-bottom: 3px solid var(--soft);
+      padding-bottom: 6px;
+    }
+    h3 {
+      font-size: 15px;
+      margin: 14px 0 6px;
+      color: var(--orange);
+    }
+    p, li { font-size: 16px; }
+    .meta { color: var(--muted); font-size: 14px; margin: 0 0 14px; }
+    .banner {
+      background: var(--soft);
+      border-left: 5px solid var(--accent);
+      padding: 12px 14px;
+      margin: 10px 0 18px;
+      font-size: 15px;
+      border-radius: 0 10px 10px 0;
+    }
+    .plan {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin: 10px 0 6px;
+      font-size: 14px;
+    }
+    .plan div {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 8px 10px;
+    }
+    .plan strong { color: var(--accent); }
+    .idea {
+      background: var(--orange-bg);
+      border: 1px solid #fdba74;
+      border-radius: 12px;
+      padding: 12px 14px;
+      margin: 8px 0 12px;
+      font-size: 15px;
+    }
+    .idea strong { color: var(--orange); }
+    .examples {
+      background: var(--green-bg);
+      border: 1px solid var(--green-border);
+      border-radius: 12px;
+      padding: 12px 14px;
+      margin: 8px 0 12px;
+    }
+    .examples .title {
+      font-weight: 700;
+      color: var(--ok);
+      margin: 0 0 8px;
+      font-size: 14px;
+    }
+    .examples p { margin: 4px 0; font-size: 15px; }
+    .examples .es {
+      color: var(--muted);
+      font-size: 13px;
+      margin-left: 6px;
+    }
+    .words {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 8px 0 12px;
+    }
+    .word {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 7px 12px;
+      font-size: 14px;
+    }
+    .word span { color: var(--muted); font-size: 12px; margin-left: 4px; }
+    .try {
+      border: 2px dashed #94a3b8;
+      border-radius: 12px;
+      padding: 12px 14px;
+      margin: 8px 0 14px;
+      background: #fff;
+    }
+    .try .label {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+    .check {
+      border: 2px solid var(--accent);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin: 12px 0 16px;
+      background: #fff;
+    }
+    .check .label {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+    .blank {
+      display: inline-block;
+      min-width: 80px;
+      border-bottom: 2px solid #7b8794;
+      height: 1em;
+    }
+    .line {
+      border-bottom: 1px solid #c5d0dc;
+      height: 36px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 8px 0 12px;
+      font-size: 15px;
+    }
+    th, td {
+      border: 1px solid var(--line);
+      padding: 8px 10px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th { background: var(--soft); font-size: 13px; }
+    .num {
+      display: inline-grid;
+      place-items: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--accent);
+      color: #fff;
+      font-size: 14px;
+      font-weight: 700;
+      margin-right: 6px;
+      vertical-align: middle;
+    }
+    .parent {
+      background: #f7fafc;
+      border-top: 3px solid var(--accent);
+      margin-top: 32px;
+      padding-top: 8px;
+    }
+    .ok { color: var(--ok); font-size: 15px; }
+    .small { font-size: 13px; color: var(--muted); }
+    .score {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 10px 0;
+      font-size: 14px;
+    }
+    .score span {
+      background: var(--soft);
+      border-radius: 8px;
+      padding: 6px 10px;
+    }
+    @media print {
+      body { background: #fff; }
+      .wrap { margin: 0; border: 0; padding: 9mm 11mm; max-width: none; }
+      .no-print { display: none; }
+      h2, .idea, .examples, .try, .check { break-inside: avoid; }
+      .parent { break-before: page; }
+    }
+    @media (max-width: 640px) {
+      .wrap { padding: 20px 16px 32px; margin: 0; border: 0; }
+      .plan { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <p class="meta no-print">Imprimí esta guía · Final de Inglés · 3.er grado</p>
+    <h1>Guía del Final de Inglés</h1>
+    <p class="meta">3.er grado · Complejo Educativo José Hernández · Nombre: ________________</p>
+
+    <div class="banner">
+      Bruno: el final es <strong>escrito</strong> (80 min, 6 consignas). Te van a pedir vocabulario,
+      completar oraciones y responder preguntas cortas.
+      Acá cada tema tiene <strong>la idea</strong>, <strong>ejemplos</strong> y <strong>Tu turno</strong>.
+      Al final hay una <strong>autoevaluación</strong> para que vos solo te corrijas con la clave de papá.
+      <br /><br />
+      Libro: <em>Hey Friends! 1</em> Units 1–5 + cuaderno.
+    </div>
+
+    <div class="plan">
+      <div><strong>Día 1</strong> · números, días, meses, estaciones, clima (20 min)</div>
+      <div><strong>Día 2</strong> · comida, sentimientos, familia (20 min)</div>
+      <div><strong>Día 3</strong> · ropa, cuerpo, have got (20 min)</div>
+      <div><strong>Día 4</strong> · casa + autoevaluación (25 min)</div>
+    </div>
+
+    <!-- 1 -->
+    <h2><span class="num">1</span> Numbers · números</h2>
+    <div class="words">
+      <span class="word">1 one</span><span class="word">2 two</span><span class="word">3 three</span>
+      <span class="word">4 four</span><span class="word">5 five</span><span class="word">6 six</span>
+      <span class="word">7 seven</span><span class="word">8 eight</span><span class="word">9 nine</span>
+      <span class="word">10 ten</span><span class="word">11 eleven</span><span class="word">12 twelve</span>
+      <span class="word">13 thirteen</span><span class="word">14 fourteen</span><span class="word">15 fifteen</span>
+      <span class="word">16 sixteen</span><span class="word">17 seventeen</span><span class="word">18 eighteen</span>
+      <span class="word">19 nineteen</span><span class="word">20 twenty</span>
+      <span class="word">30 thirty</span><span class="word">40 forty</span><span class="word">50 fifty</span>
+      <span class="word">60 sixty</span><span class="word">70 seventy</span><span class="word">80 eighty</span>
+      <span class="word">90 ninety</span><span class="word">100 one hundred</span>
+    </div>
+    <div class="idea">
+      <strong>La idea:</strong> saber escribirlos y leerlos. Para la edad: <em>He’s 8 years old.</em>
+    </div>
+    <div class="examples">
+      <p class="title">Mirá estos ejemplos</p>
+      <p>15 → fifteen &nbsp;·&nbsp; 40 → forty &nbsp;·&nbsp; 100 → one hundred</p>
+      <p>She’s 9 years old. <span class="es">→ Ella tiene 9 años.</span></p>
+      <p>He’s 8 years old. <span class="es">→ Él tiene 8 años.</span></p>
+    </div>
+    <div class="try">
+      <div class="label">Tu turno</div>
+      <p>a) 12 → <span class="blank"></span> &nbsp; b) 20 → <span class="blank"></span> &nbsp; c) 50 → <span class="blank"></span></p>
+      <p>d) 80 → <span class="blank"></span> &nbsp; e) 100 → <span class="blank" style="min-width:120px"></span></p>
+      <p>f) I’m _______________ years old.</p>
+    </div>
+
+    <!-- 2 -->
+    <h2><span class="num">2</span> Days · días de la semana</h2>
+    <div class="words">
+      <span class="word">Monday <span>lunes</span></span>
+      <span class="word">Tuesday <span>martes</span></span>
+      <span class="word">Wednesday <span>miércoles</span></span>
+      <span class="word">Thursday <span>jueves</span></span>
+      <span class="word">Friday <span>viernes</span></span>
+      <span class="word">Saturday <span>sábado</span></span>
+      <span class="word">Sunday <span>domingo</span></span>
+    </div>
+    <div class="idea">
+      <strong>La idea:</strong> siempre con mayúscula. Empiezan en Monday.
+    </div>
+    <div class="examples">
+      <p class="title">Mirá estos ejemplos</p>
+      <p>Today is Monday. <span class="es">→ Hoy es lunes.</span></p>
+      <p>Tomorrow is Tuesday.</p>
+      <p>I go to school from Monday to Friday.</p>
+    </div>
+    <div class="try">
+      <div class="label">Tu turno</div>
+      <p>a) lunes → <span class="blank"></span> &nbsp; b) viernes → <span class="blank"></span></p>
+      <p>c) sábado → <span class="blank"></span> &nbsp; d) domingo → <span class="blank"></span></p>
+      <p>e) Ordená: Friday · Monday · Sunday · Wednesday</p>
+      <div class="line"></div>
+    </div>
+
+    <!-- 3 -->
+    <h2><span class="num">3</span> Months &amp; seasons · meses y estaciones</h2>
+    <div class="words">
+      <span class="word">January</span><span class="word">February</span><span class="word">March</span>
+      <span class="word">April</span><span class="word">May</span><span class="word">June</span>
+      <span class="word">July</span><span class="word">August</span><span class="word">September</span>
+      <span class="word">October</span><span class="word">November</span><span class="word">December</span>
+      <span class="word">spring <span>primavera</span></span>
+      <span class="word">summer <span>verano</span></span>
+      <span class="word">autumn <span>otoño</span></span>
+      <span class="word">winter <span>invierno</span></span>
+    </div>
+    <div class="idea">
+      <strong>Preguntas típicas:</strong><br />
+      What month is it? → It’s December.<br />
+      When is your birthday? → It’s in January.
+    </div>
+    <div class="examples">
+      <p class="title">Mirá estos ejemplos</p>
+      <p>What month is it? → It’s March.</p>
+      <p>When is your birthday? → It’s in July.</p>
+      <p>My birthday is in December. <span class="es">→ Mi cumpleaños es en diciembre.</span></p>
+      <p>In summer it’s hot. In winter it’s cold.</p>
+    </div>
+    <div class="try">
+      <div class="label">Tu turno</div>
+      <p>a) What month is it? (diciembre) → <span class="blank" style="min-width:160px"></span></p>
+      <p>b) When is your birthday? → It’s in _______________.</p>
+      <p>c) verano → <span class="blank"></span> &nbsp; invierno → <span class="blank"></span></p>
+      <p>d) octubre → <span class="blank"></span> &nbsp; febrero → <span class="blank"></span></p>
+    </div>
+
+    <!-- 4 -->
+    <h2><span class="num">4</span> The weather · el clima</h2>
+    <div class="words">
+      <span class="word">hot <span>calor</span></span>
+      <span class="word">cold <span>frío</span></span>
+      <span class="word">sunny <span>soleado</span></span>
+      <span class="word">cloudy <span>nublado</span></span>
+      <span class="word">rainy <span>lluvioso</span></span>
+      <span class="word">snowy <span>con nieve</span></span>
+      <span class="word">windy <span>ventoso</span></span>
+    </div>
+    <div class="examples">
+      <p class="title">Mirá estos ejemplos</p>
+      <p>It’s sunny. <span class="es">→ Está soleado.</span></p>
+      <p>It’s cold and windy.</p>
+      <p>It’s rainy today. It’s hot in summer.</p>
+    </div>
+    <div class="try">
+      <div class="label">Tu turno</div>
+      <p>a) soleado → It’s _______________.</p>
+      <p>b) lluvioso → It’s _______________.</p>
+      <p>c) Hoy (inventá): It’s _______________.</p>
+    </div>
+
+    <!-- 5 -->
+    <h2><span class="num">5</span> Food · comida</h2>
+    <div class="words">
+      <span class="word">cheese <span>queso</span></span>
+      <span class="word">meat <span>carne</span></span>
+      <span class="word">fruit <span>fruta</span></span>
+      <span class="word">salad <span>ensalada</span></span>
+      <span class="word">ice-cream <span>helado</span></span>
+      <span class="word">cake <span>torta</span></span>
+      <span class="word">juice <span>jugo</span></span>
+      <span class="word">sweets <span>golosinas</span></span>
+    </div>
+    <div class="examples">
+      <p class="title">Mirá estos ejemplos</p>
+      <p>I like cheese and fruit.</p>
+      <p>I don’t like meat. <span class="es">→ No me gusta la carne.</span></p>
+      <p>She likes ice-cream and cake.</p>
+    </div>
+    <div class="try">
+      <div class="label">Tu turno</div>
+      <p>a) queso → <span class="blank"></span> &nbsp; b) jugo → <span class="blank"></span> &nbsp; c) torta → <span class="blank"></span></p>
+      <p>d) I like _______________. I don’t like _______________.</p>
+    </div>
+
+    <!-- 6 -->
+    <h2><span class="num">6</span> Feelings · sentimientos</h2>
+    <div class="words">
+      <span class="word">happy <span>feliz</span></span>
+      <span class="word">sad <span>triste</span></span>
+      <span class="word">angry <span>enojado</span></span>
+      <span class="word">afraid <span>asustado</span></span>
+      <span class="word">tired <span>cansado</span></span>
+      <span class="word">thirsty <span>con sed</span></span>
+      <span class="word">hungry <span>con hambre</span></span>
+    </div>
+    <div class="idea">
+      <strong>La idea:</strong> He’s / She’s + feeling.<br />
+      Pregunta: Is she sad? → Yes, she is. / No, she isn’t.
+    </div>
+    <div class="examples">
+      <p class="title">Mirá estos ejemplos</p>
+      <p>He’s happy. <span class="es">→ Él está feliz.</span></p>
+      <p>She’s tired. I’m hungry.</p>
+      <p>Is she sad? → No, she isn’t.</p>
+      <p>Is he angry? → Yes, he is.</p>
+    </div>
+    <div class="try">
+      <div class="label">Tu turno</div>
+      <p>a) She’s _______________ (feliz).</p>
+      <p>b) He’s _______________ (cansado).</p>
+      <p>c) Is she sad? (no) → <span class="blank" style="min-width:140px"></span></p>
+      <p>d) Is he hungry? (sí) → <span class="blank" style="min-width:140px"></span></p>
+    </div>
+
+    <!-- 7 -->
+    <h2><span class="num">7</span> Family · familia y presentar</h2>
+    <div class="words">
+      <span class="word">father <span>papá</span></span>
+      <span class="word">mother <span>mamá</span></span>
+      <span class="word">sister <span>hermana</span></span>
+      <span class="word">brother <span>hermano</span></span>
+      <span class="word">grandmother <span>abuela</span></span>
+      <span class="word">grandfather <span>abuelo</span></span>
+      <span class="word">cousin <span>primo/a</span></span>
+      <span class="word">aunt <span>tía</span></span>
+      <span class="word">uncle <span>tío</span></span>
+    </div>
+    <div class="idea">
+      <strong>Presentar a alguien (3 pasos):</strong><br />
+      1) This is my friend Lucas.<br />
+      2) He’s 8 years old.<br />
+      3) He’s happy.<br />
+      Pregunta: Has he got a brother? → Yes, he has. / No, he hasn’t.
+    </div>
+    <div class="examples">
+      <p class="title">Mirá estos ejemplos</p>
+      <p>This is my friend Martina. She’s 9 years old. She’s happy.</p>
+      <p>This is my cousin Tom. He’s 7 years old. He’s hungry.</p>
+      <p>Has she got a sister? → Yes, she has.</p>
+      <p>Has he got a brother? → No, he hasn’t.</p>
+    </div>
+    <div class="try">
+      <div class="label">Tu turno</div>
+      <p>a) This is my friend _______________. He’s / She’s _______________ years old. He’s / She’s _______________.</p>
+      <p>b) tía → <span class="blank"></span> &nbsp; abuelo → <span class="blank" style="min-width:120px"></span></p>
+      <p>c) Has he got a brother? (no) → <span class="blank" style="min-width:140px"></span></p>
+    </div>
+
+    <!-- 8 -->
+    <h2><span class="num">8</span> Clothes · ropa</h2>
+    <div class="words">
+      <span class="word">jumper <span>sweater</span></span>
+      <span class="word">jacket <span>campera</span></span>
+      <span class="word">shoes <span>zapatos</span></span>
+      <span class="word">hat <span>sombrero</span></span>
+      <span class="word">cap <span>gorra</span></span>
+      <span class="word">skirt <span>pollera</span></span>
+      <span class="word">dress <span>vestido</span></span>
+      <span class="word">t-shirt <span>remera</span></span>
+    </div>
+    <div class="idea">
+      <strong>La idea:</strong> qué tiene puesto ahora.<br />
+      I’m wearing… / I’m not wearing…<br />
+      He’s / She’s wearing… · He / She isn’t wearing…<br />
+      What is he wearing? → He’s wearing a t-shirt.
+    </div>
+    <div class="examples">
+      <p class="title">Mirá estos ejemplos</p>
+      <p>I’m wearing a t-shirt and shoes.</p>
+      <p>I’m not wearing a hat.</p>
+      <p>She’s wearing a dress. She isn’t wearing a jacket.</p>
+      <p>What is he wearing? → He’s wearing a jumper and shoes.</p>
+    </div>
+    <div class="try">
+      <div class="label">Tu turno</div>
+      <p>a) I’m wearing a _______________. I’m not wearing a _______________.</p>
+      <p>b) She _______________ (wear) a skirt.</p>
+      <p>c) He _______________ (not / wear) a cap.</p>
+      <p>d) What is she wearing? → She’s wearing _______________.</p>
+    </div>
+
+    <!-- 9 -->
+    <h2><span class="num">9</span> Body &amp; hair · cuerpo y pelo</h2>
+    <div class="words">
+      <span class="word">hair <span>pelo</span></span>
+      <span class="word">eyes <span>ojos</span></span>
+      <span class="word">mouth <span>boca</span></span>
+      <span class="word">nose <span>nariz</span></span>
+      <span class="word">ear <span>oreja</span></span>
+      <span class="word">hand <span>mano</span></span>
+      <span class="word">finger <span>dedo</span></span>
+      <span class="word">arm <span>brazo</span></span>
+      <span class="word">leg <span>pierna</span></span>
+      <span class="word">foot / feet <span>pie / pies</span></span>
+      <span class="word">long <span>largo</span></span>
+      <span class="word">short <span>corto</span></span>
+      <span class="word">straight <span>lacio</span></span>
+      <span class="word">curly <span>rizado</span></span>
+      <span class="word">wavy <span>ondulado</span></span>
+    </div>
+    <div class="idea">
+      <strong>Have got = tener</strong><br />
+      She’s got long and straight hair.<br />
+      I’ve got short and curly hair.<br />
+      He hasn’t got long hair.<br />
+      Has she got green eyes? → Yes, she has. / No, she hasn’t.
+    </div>
+    <div class="examples">
+      <p class="title">Mirá estos ejemplos</p>
+      <p>She’s got long and straight hair. <span class="es">→ Ella tiene pelo largo y lacio.</span></p>
+      <p>I’ve got short and curly hair.</p>
+      <p>He hasn’t got long hair.</p>
+      <p>Has he got curly hair? → No, he hasn’t.</p>
+      <p>Has she got green eyes? → Yes, she has.</p>
+    </div>
+    <div class="try">
+      <div class="label">Tu turno</div>
+      <p>a) nariz → <span class="blank"></span> &nbsp; pies → <span class="blank"></span> &nbsp; brazo → <span class="blank"></span></p>
+      <p>b) She’s got _______________ and _______________ hair.</p>
+      <p>c) He _______________ got long hair. (negativo)</p>
+      <p>d) Has she got curly hair? (no) → <span class="blank" style="min-width:140px"></span></p>
+      <p>e) Escribí sobre vos: I’ve got _______________.</p>
+    </div>
+
+    <!-- 10 -->
+    <h2><span class="num">10</span> House · la casa</h2>
+    <div class="words">
+      <span class="word">kitchen <span>cocina</span></span>
+      <span class="word">living room <span>living</span></span>
+      <span class="word">bedroom <span>dormitorio</span></span>
+      <span class="word">bathroom <span>baño</span></span>
+      <span class="word">garage <span>garage</span></span>
+      <span class="word">wardrobe <span>placard</span></span>
+      <span class="word">fridge <span>heladera</span></span>
+      <span class="word">table <span>mesa</span></span>
+      <span class="word">bookcase <span>biblioteca</span></span>
+      <span class="word">bed <span>cama</span></span>
+      <span class="word">toilet <span>inodoro</span></span>
+      <span class="word">bath <span>bañera</span></span>
+      <span class="word">sofa <span>sofá</span></span>
+    </div>
+    <div class="idea">
+      <strong>There is</strong> = hay (1 cosa).<br />
+      There is a bookcase in the living room.<br />
+      Is there a sofa in the living room? → Yes, there is. / No, there isn’t.
+    </div>
+    <div class="examples">
+      <p class="title">Mirá estos ejemplos</p>
+      <p>There is a fridge in the kitchen.</p>
+      <p>There is a bed in the bedroom.</p>
+      <p>There is a sofa in the living room.</p>
+      <p>Is there a bath in the bathroom? → Yes, there is.</p>
+      <p>Is there a bookcase in the garage? → No, there isn’t.</p>
+    </div>
+    <div class="try">
+      <div class="label">Tu turno</div>
+      <p>a) cocina → <span class="blank"></span> &nbsp; baño → <span class="blank"></span></p>
+      <p>b) There is a _______________ in the _______________.</p>
+      <p>c) Is there a sofa in the living room? (sí) → <span class="blank" style="min-width:140px"></span></p>
+      <p>d) Is there a fridge in the bedroom? (no) → <span class="blank" style="min-width:140px"></span></p>
+    </div>
+
+    <!-- Cheat sheet -->
+    <h2><span class="num">★</span> Preguntas mágicas del examen</h2>
+    <p class="small">Memorizá estas. Salen casi iguales en el protocolo.</p>
+    <table>
+      <tr><th>Pregunta</th><th>Respuesta modelo</th></tr>
+      <tr><td>What month is it?</td><td>It’s December.</td></tr>
+      <tr><td>When is your birthday?</td><td>It’s in January.</td></tr>
+      <tr><td>Is she sad?</td><td>No, she isn’t. / Yes, she is.</td></tr>
+      <tr><td>What is he wearing?</td><td>He’s wearing a t-shirt.</td></tr>
+      <tr><td>Has he got a brother?</td><td>No, he hasn’t. / Yes, he has.</td></tr>
+      <tr><td>Is there a sofa in the living room?</td><td>Yes, there is. / No, there isn’t.</td></tr>
+      <tr><td>Has she got green eyes?</td><td>Yes, she has. / No, she hasn’t.</td></tr>
+    </table>
+
+    <!-- Autoevaluación -->
+    <h2><span class="num">✓</span> Autoevaluación (como el final)</h2>
+    <p>Hacelo <strong>sin mirar</strong>. Después abrí la clave de papá y marcá ✓ o ✗. Meta: 10/12 o más.</p>
+
+    <div class="check">
+      <div class="label">Parte A · Vocabulario (escribí en inglés)</div>
+      <p>1. viernes → <span class="blank"></span></p>
+      <p>2. julio → <span class="blank"></span></p>
+      <p>3. invierno → <span class="blank"></span></p>
+      <p>4. helado → <span class="blank"></span></p>
+      <p>5. cansado → <span class="blank"></span></p>
+      <p>6. hermana → <span class="blank"></span></p>
+      <p>7. remera → <span class="blank"></span></p>
+      <p>8. cocina → <span class="blank"></span></p>
+    </div>
+
+    <div class="check">
+      <div class="label">Parte B · Oraciones (completá)</div>
+      <p>9. She _______ got long and straight hair.</p>
+      <p>10. I’m _______ a blue t-shirt. (wear)</p>
+      <p>11. There _______ a bookcase in the living room.</p>
+      <div class="line"></div>
+    </div>
+
+    <div class="check">
+      <div class="label">Parte C · Preguntas (respondé corto)</div>
+      <p>12. What month is it? (marzo) → <span class="blank" style="min-width:160px"></span></p>
+      <p>13. Is she sad? (no) → <span class="blank" style="min-width:140px"></span></p>
+      <p>14. Has he got a brother? (sí) → <span class="blank" style="min-width:140px"></span></p>
+      <p>15. Is there a sofa in the living room? (sí) → <span class="blank" style="min-width:140px"></span></p>
+      <p>16. What is he wearing? (gorra y zapatos)</p>
+      <div class="line"></div>
+    </div>
+
+    <div class="check">
+      <div class="label">Parte D · Escribí vos (2 oraciones)</div>
+      <p>17. Presentá a un amigo (nombre + edad + feeling):</p>
+      <div class="line"></div>
+      <div class="line"></div>
+      <p>18. Describí tu pelo:</p>
+      <div class="line"></div>
+    </div>
+
+    <div class="score">
+      <span>Mi puntaje: _____ / 18</span>
+      <span>18–16 genial</span>
+      <span>15–12 bien, repasá lo marcado</span>
+      <span>11 o menos · otro día de práctica</span>
+    </div>
+
+    <div class="parent">
+      <h2>Clave para papá / autoevaluación</h2>
+      <p class="small">
+        Cómo acompañar: 15–20 min por bloque. Él lee los ejemplos en voz alta, después hace “Tu turno”.
+        En la autoevaluación no ayudas: solo corregís al final. Ortografía cuenta (days, months, body, clothes, house).
+      </p>
+
+      <p><strong>1 Numbers:</strong> a) twelve · b) twenty · c) fifty · d) eighty · e) one hundred · f) libre (su edad)</p>
+      <p><strong>2 Days:</strong> a) Monday · b) Friday · c) Saturday · d) Sunday · e) Monday · Wednesday · Friday · Sunday</p>
+      <p><strong>3 Months:</strong> a) It’s December. · b) el mes de su cumpleaños · c) summer / winter · d) October / February</p>
+      <p><strong>4 Weather:</strong> a) sunny · b) rainy · c) libre</p>
+      <p><strong>5 Food:</strong> a) cheese · b) juice · c) cake · d) libre</p>
+      <p><strong>6 Feelings:</strong> a) happy · b) tired · c) No, she isn’t. · d) Yes, he is.</p>
+      <p><strong>7 Family:</strong> a) libre con estructura This is… / years old / feeling · b) aunt / grandfather · c) No, he hasn’t.</p>
+      <p><strong>8 Clothes:</strong> a) libre · b) is wearing · c) isn’t wearing · d) libre (skirt/dress/t-shirt…)</p>
+      <p><strong>9 Body:</strong> a) nose / feet / arm · b) long/short + straight/curly/wavy · c) hasn’t · d) No, she hasn’t. · e) libre</p>
+      <p><strong>10 House:</strong> a) kitchen / bathroom · b) ej. fridge–kitchen, sofa–living room, bed–bedroom · c) Yes, there is. · d) No, there isn’t.</p>
+
+      <p class="ok"><strong>Autoevaluación</strong></p>
+      <p>1 Friday · 2 July · 3 winter · 4 ice-cream · 5 tired · 6 sister · 7 t-shirt · 8 kitchen</p>
+      <p>9 ’s / has · 10 wearing · 11 is</p>
+      <p>12 It’s March. · 13 No, she isn’t. · 14 Yes, he has. · 15 Yes, there is.</p>
+      <p>16 He’s wearing a cap and shoes.</p>
+      <p>17 modelo: This is my friend Lucas. He’s 8 years old. He’s happy.</p>
+      <p>18 modelo: I’ve got short and curly hair. / She’s got long and straight hair.</p>
+
+      <p class="small">
+        Día antes del final: solo la tabla de “preguntas mágicas” + la autoevaluación otra vez.
+        Si falla ropa / have got / there is, repasá solo esos 3 bloques 10 minutos.
+      </p>
+    </div>
+  </div>
+</body>
+</html>
